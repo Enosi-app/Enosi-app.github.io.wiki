@@ -1,1 +1,1 @@
-# Welcome to the Enosi-wiki!
+Bonvenon al la Enosi-vikio!
